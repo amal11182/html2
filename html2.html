@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delicious Bites Menu</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --cream:   #FAF6EF;
+      --brown:   #3B2A1A;
+      --gold:    #C49A3C;
+      --rust:    #A0522D;
+      --muted:   #7A6A57;
+      --divider: #D9CFC0;
+    }
+
+    body {
+      background-color: var(--cream);
+      color: var(--brown);
+      font-family: 'Lato', sans-serif;
+      font-weight: 300;
+      line-height: 1.7;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px 40px;
+      border-bottom: 1px solid var(--divider);
+      position: relative;
+    }
+    header::after {
+      content: '';
+      display: block;
+      width: 60px;
+      height: 2px;
+      background: var(--gold);
+      margin: 18px auto 0;
+    }
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      letter-spacing: 0.04em;
+      color: var(--brown);
+    }
+    header p.tagline {
+      font-size: 0.95rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 20px 24px 60px;
+    }
+
+    .menu-section {
+      margin-top: 56px;
+    }
+    .menu-section h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.6rem;
+      font-style: italic;
+      color: var(--rust);
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .menu-section h2::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--divider);
+    }
+
+    .menu-section ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .menu-section li {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 0 14px;
+      padding-bottom: 20px;
+      border-bottom: 1px dashed var(--divider);
+    }
+    .menu-section li:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .bullet {
+      width: 6px;
+      height: 6px;
+      background: var(--gold);
+      border-radius: 50%;
+      margin-top: 9px;
+      flex-shrink: 0;
+    }
+    .item-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--brown);
+      margin-bottom: 4px;
+    }
+    .item-desc {
+      font-size: 0.9rem;
+      color: var(--muted);
+      font-weight: 300;
+    }
+
+    footer {
+      text-align: center;
+      padding: 32px 20px 48px;
+      border-top: 1px solid var(--divider);
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--rust);
+      text-decoration: none;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      border-bottom: 1px solid var(--rust);
+      padding-bottom: 1px;
+      transition: color 0.2s, border-color 0.2s;
+    }
+    footer a:hover {
+      color: var(--gold);
+      border-color: var(--gold);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <p class="tagline">Est. 2024 · Fine Casual Dining</p>
+    <h1>Delicious Bites Menu</h1>
+  </header>
+
+  <main>
+
+    <section class="menu-section">
+      <h2>Appetizers</h2>
+      <ul>
+        <li>
+          <div class="bullet"></div>
+          <div>
+            <p class="item-name">Caprese Salad</p>
+            <p class="item-desc">Fresh tomatoes, mozzarella, and basil drizzled with balsamic glaze.</p>
+          </div>
+        </li>
+        <li>
+          <div class="bullet"></div>
+          <div>
+            <p class="item-name">Crispy Calamari</p>
+            <p class="item-desc">Lightly breaded squid rings fried golden, served with a zesty marinara dipping sauce.</p>
+          </div>
+        </li>
+        <li>
+          <div class="bullet"></div>
+          <div>
+            <p class="item-name">Wild Mushroom Bruschetta</p>
+            <p class="item-desc">Toasted sourdough topped with sautéed wild mushrooms, garlic, thyme, and a drizzle of truffle oil.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="menu-section">
+      <h2>Main Courses</h2>
+      <ul>
+        <li>
+          <div class="bullet"></div>
+          <div>
+            <p class="item-name">Grilled Salmon</p>
+            <p class="item-desc">Salmon fillet seasoned and grilled to perfection, served with lemon butter sauce.</p>
+          </div>
+        </li>
+        <li>
+          <div class="bullet"></div>
+          <div>
+            <p class="item-name">Slow-Braised Short Rib</p>
+            <p class="item-desc">Bone-in beef short rib braised for six hours in red wine reduction, served with creamy polenta and roasted carrots.</p>
+          </div>
+        </li>
+        <li>
+          <div class="bullet"></div>
+          <div>
+            <p class="item-name">Roasted Butternut Risotto</p>
+            <p class="item-desc">Arborio rice slow-cooked with butternut squash purée, sage brown butter, and shaved Parmesan. Vegetarian.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="menu-section">
+      <h2>Desserts</h2>
+      <ul>
+        <li>
+          <div class="bullet"></div>
+          <div>
+            <p class="item-name">Chocolate Fondue</p>
+            <p class="item-desc">Assorted fruits and marshmallows served with rich chocolate fondue.</p>
+          </div>
+        </li>
+        <li>
+          <div class="bullet"></div>
+          <div>
+            <p class="item-name">Crème Brûlée</p>
+            <p class="item-desc">Classic vanilla custard with a perfectly caramelised sugar crust, garnished with fresh seasonal berries.</p>
+          </div>
+        </li>
+        <li>
+          <div class="bullet"></div>
+          <div>
+            <p class="item-name">Warm Sticky Toffee Pudding</p>
+            <p class="item-desc">Date sponge cake drenched in warm toffee sauce, served with a scoop of Madagascar vanilla ice cream.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Interested in dining with us? &nbsp;<a href="contact.html">Contact us for reservations</a></p>
+  </footer>
+
+</body>
+</html>
